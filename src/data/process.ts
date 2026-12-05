@@ -49,7 +49,7 @@ export type FitStatus = "done" | "sample" | "learning";
 export const fit: { need: string; answer: string; status: FitStatus[] }[] = [
   {
     need: "Social captions and carousel copy",
-    answer: "I handle the festival pages for Vibrance and TechnoVIT. Carousel sample 04.",
+    answer: "Handled the festival pages for Vibrance and TechnoVIT. Carousel sample 04.",
     status: ["done", "sample"],
   },
   {
@@ -150,9 +150,9 @@ export const engineering = {
 };
 
 export const about = {
-  lead: "I’m Mithin, a final-year Computer Science (AI & ML) student at VIT Chennai who spends as much time on festival teams and behind a camera as writing code.",
+  lead: "I’m Mithin, a final-year Computer Science (AI & ML) student at VIT Chennai who has spent as much time on festival teams and behind a camera as writing code.",
   body: [
-    "For two years I’ve worked on the teams that make VIT Chennai’s festivals and clubs visible: first as Head of Visual Media and Event Management at VOICE-IT, then as Head of Outreach for Student Welfare, where I handle the social pages for Vibrance and TechnoVIT and look after sponsorship, publicity, media, delegate visits and international meetings.",
+    "For two years I worked on the teams that make VIT Chennai’s festivals and clubs visible: first as Head of Visual Media and Event Management at VOICE-IT, then as Head of Outreach for Student Welfare, where I handled the social pages for Vibrance and TechnoVIT and looked after sponsorship, publicity, media, delegate visits and international meetings.",
     "I want a content and brand role where I write about products people use every day, work next to designers and editors, and where getting the facts right is part of the job.",
   ],
   facts: [

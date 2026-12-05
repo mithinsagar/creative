@@ -198,7 +198,7 @@ export default function ContactSheet() {
           eyebrow="Photography and outreach"
           title="Stage, crowd"
           accent="and the team."
-          lead="Vibrance from the front of the stage, more live work at VIT Chennai, and the people I run events with. Stage work is available light: the lighting designer’s rig, nothing added."
+          lead="Vibrance from the front of the stage, more live work at VIT Chennai, and the people I ran events with. Stage work is available light: the lighting designer’s rig, nothing added."
         />
 
         <div className="mt-14 flex flex-col gap-8 md:mt-20 md:gap-10">

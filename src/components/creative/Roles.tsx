@@ -12,7 +12,7 @@ export default function Roles() {
       <Container>
         <div className="mb-8 flex items-center gap-4 md:mb-10">
           <span className="h-1.5 w-1.5 rounded-full bg-ember" />
-          <span className="label text-dust">On the team</span>
+          <span className="label text-dust">Roles held</span>
         </div>
         <ol className="grid gap-px overflow-hidden rounded-2xl border border-bone/[0.08] bg-bone/[0.07] md:grid-cols-3">
           {roles.map((r, i) => (

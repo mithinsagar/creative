@@ -31,7 +31,7 @@ const instrument = Instrument_Serif({
 
 const title = "Mithin Sagar · Content, Brand & Creative Portfolio";
 const description =
-  "Festival social media, video, design, photography and writing samples by Mithin Sagar S: Head of Outreach for Student Welfare at VIT Chennai (Vibrance, TechnoVIT).";
+  "Festival social media, video, design, photography and writing samples by Mithin Sagar S, former Head of Outreach for Student Welfare at VIT Chennai (Vibrance, TechnoVIT).";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),

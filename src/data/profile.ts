@@ -41,7 +41,7 @@ export const hero = {
   headlineAccent: "for the screen.",
   hello: "Hi, I’m Mithin.",
   intro:
-    "I handle the social media pages for VIT Chennai’s international festivals, Vibrance and TechnoVIT, as Head of Outreach for Student Welfare. Before that I led visual media at VOICE-IT, the campus radio club. I shoot, edit, design and write, and I check the facts before anything goes out.",
+    "As Head of Outreach for Student Welfare, I handled the social media pages for VIT Chennai’s international festivals, Vibrance and TechnoVIT. Before that I led visual media at VOICE-IT, the campus radio club. I shoot, edit, design and write, and I check the facts before anything goes out.",
 };
 
 /** The credits strip under the hero. Titles exactly as on your résumé. */
