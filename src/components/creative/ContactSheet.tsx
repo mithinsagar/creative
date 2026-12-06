@@ -3,7 +3,7 @@
 import { useState, type CSSProperties } from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
-import { filmEdge, liveFrames, outreachSlots, prints, vibranceFrames, type Frame } from "@/data/photos";
+import { concertFrames, filmEdge, outreachSlots, prints, ramyaFrames, vibranceFrames, type Frame } from "@/data/photos";
 import { SHOW_PLACEHOLDERS } from "@/data/profile";
 import { asset } from "@/lib/base";
 import { EASE, viewportSoft } from "@/lib/motion";
@@ -198,13 +198,13 @@ export default function ContactSheet() {
           eyebrow="Photography and outreach"
           title="Stage, crowd"
           accent="and the team."
-          lead="Vibrance from the front of the stage, more live work at VIT Chennai, and the people I ran events with. Stage work is available light: the lighting designer’s rig, nothing added."
+          lead="Vibrance from the front of the stage across its nights, more concerts from my photography page, and the people I ran events with. Stage work is available light: the lighting designer’s rig, nothing added."
         />
 
         <div className="mt-14 flex flex-col gap-8 md:mt-20 md:gap-10">
           <Strip frames={vibranceFrames} edge={filmEdge.vibrance} />
-          <Strip frames={liveFrames} edge={filmEdge.live} startAt={vibranceFrames.length + 1} grid />
-          <Todo tone="dark">Name the event(s) on the second strip, so the edge text can say where it was shot.</Todo>
+          <Strip frames={ramyaFrames} edge={filmEdge.ramya} startAt={vibranceFrames.length + 1} />
+          <Strip frames={concertFrames} edge={filmEdge.concerts} startAt={vibranceFrames.length + ramyaFrames.length + 1} />
         </div>
 
         <div className="mt-24 md:mt-32">

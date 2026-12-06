@@ -80,12 +80,12 @@ export default function Hero() {
             <Viewfinder
               priority
               frames={heroFrames}
-              topRight="Vibrance · Day 1"
+              topRight="Vibrance · Main stage"
               bottomRight="A7 III · 70–200 f/2.8"
               className="aspect-[4/5] w-full lg:aspect-auto lg:min-h-[34rem] lg:flex-1"
             />
             <figcaption className="label-sm text-graphite">
-              Frames I shot on Day 1 of Vibrance · more in{" "}
+              Frames I shot at Vibrance · more in{" "}
               <a href="#photo" className="link-underline text-press">
                 Photo
               </a>

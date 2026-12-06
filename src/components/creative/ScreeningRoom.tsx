@@ -166,7 +166,7 @@ export default function ScreeningRoom() {
           eyebrow="Video and social"
           title="Trailers, reels"
           accent="and the cut."
-          lead="Festival trailers, reels for the pages and club edits from VOICE-IT, each with what I did on it."
+          lead="Festival trailers, a night-by-night aftermovie series for the Vibrance page, and an event aftermovie for VOICE-IT. Each one opens on Instagram."
         />
 
         {wide.length > 0 && (

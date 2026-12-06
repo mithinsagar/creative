@@ -3,9 +3,10 @@
    Image files and sizes live in media.json (copied from the
    engineering portfolio). Captions and credits live here.
 
-   The Vibrance frames are dated 18 Feb 2026 in their EXIF and were
-   shot on a Sony A7 III with a 70–200mm f/2.8, which is what the
-   film-edge text says. The "live" set has no event name yet.
+   The main-stage Vibrance frames are dated 18 Feb 2026 in their EXIF
+   and were shot on a Sony A7 III with a 70–200mm f/2.8. The Ramya Ram
+   set is also Vibrance (Drive folder "Ramya Ram maam Vibrance"). The
+   concert set comes from @mspixel.psd, Mithin's photography page.
    ================================================================== */
 
 import media from "./media.json";
@@ -30,11 +31,29 @@ const vibranceCaptions: [string, string, string, boolean?][] = [
   ["stage-10", "Front row", "The moment the crowd noise arrives, before the next line starts."],
 ];
 
-const liveCaptions: [string, string, string][] = [
-  ["live-01", "Beam", "A silhouette held against the wash while the beams did the composing."],
-  ["live-03", "Pyro", "Metered for the flame bar and let everything under it fall away."],
-  ["live-04", "The room", "Crowd, stage, crowd: three frames laid out to describe a night better than one."],
-  ["live-05", "Set", "One performer across a set, cut down to the three moments worth keeping."],
+const ramyaCaptions: [string, string, string, boolean?][] = [
+  ["ramya-01", "Name in lights", "Her name across the LED wall and a flame jet on cue. Waited for both in one frame.", true],
+  ["ramya-02", "Fan of beams", "Shot from the centre line so the beams open out symmetrically behind her."],
+  ["ramya-03", "Mid-line", "Warm key on the face, cool spill everywhere else."],
+  ["ramya-04", "Reach", "Mic up, sunglasses on, a single blue spot cutting through the haze.", true],
+  ["ramya-05", "Both hands up", "The crowd copied this a second later."],
+  ["ramya-06", "Under the spots", "Three overhead spots, held in the corners of the frame."],
+  ["ramya-07", "Embers", "Low angle into the warm wash, the rig lights reading as embers."],
+  ["ramya-08", "Cold fire", "A spark fountain on the downbeat, exposed for the sparks."],
+];
+
+const concertCaptions: [string, string, string, boolean?][] = [
+  ["concert-01", "VIT Chennai main stage", "The full rig in one frame: the stage, the screen and the performer at the front.", true],
+  ["concert-02", "Blue hour", "A single singer under a wash of blue beams."],
+  ["concert-03", "Orange room", "Backlit in amber with the beams breaking out of the frame."],
+  ["concert-04", "Hands up", "Shot from the pit so the crowd frames the stage."],
+  ["concert-05", "Haze", "Smoke, beams and a full crowd, exposed for the stage."],
+  ["concert-06", "Sparks", "Spark fountains either side as the chorus lands.", true],
+  ["concert-07", "Prism", "Shot through the light so the flare does the framing."],
+  ["concert-08", "Neon", "Pink and blue LED panels behind a warm-lit singer."],
+  ["concert-09", "Mono", "One frame in black and white, where the beams read as lines."],
+  ["concert-10", "Bharatanatyam", "Two dancers mid-move against the projection wall."],
+  ["concert-11", "Solo", "A dancer in a held pose, green and red stage light either side."],
 ];
 
 export const vibranceFrames: Frame[] = vibranceCaptions.map(([id, title, caption, pick]) => ({
@@ -45,17 +64,16 @@ export const vibranceFrames: Frame[] = vibranceCaptions.map(([id, title, caption
   ...photoFiles[id],
 }));
 
-export const liveFrames: Frame[] = liveCaptions.map(([id, title, caption]) => ({
-  id,
-  title,
-  caption,
-  ...photoFiles[id],
-}));
+const build = (list: [string, string, string, boolean?][]): Frame[] =>
+  list.map(([id, title, caption, pick]) => ({ id, title, caption, pick, ...photoFiles[id] }));
+
+export const ramyaFrames = build(ramyaCaptions);
+export const concertFrames = build(concertCaptions);
 
 export const filmEdge = {
-  vibrance: "VIBRANCE · DAY 1 · SONY A7 III · 70–200 F2.8",
-  /** TO ADD: name the event(s) these were shot at. */
-  live: "LIVE · VIT CHENNAI",
+  vibrance: "VIBRANCE · MAIN STAGE · SONY A7 III · 70–200 F2.8",
+  ramya: "VIBRANCE · RAMYA RAM LIVE",
+  concerts: "LIVE · CONCERTS AND STAGE SHOWS · @MSPIXEL.PSD",
 };
 
 /* ---------------- team and outreach prints ---------------- */

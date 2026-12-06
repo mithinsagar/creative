@@ -12,7 +12,7 @@
  * Set it to false before you share the link widely: every slot that is
  * still empty disappears, and only finished work shows.
  */
-export const SHOW_PLACEHOLDERS = true;
+export const SHOW_PLACEHOLDERS = false;
 
 export const profile = {
   name: "Mithin Sagar S",
